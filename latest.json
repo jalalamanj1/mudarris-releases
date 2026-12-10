@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "versionCode": 11,
+  "version": "1.2.0",
+  "versionCode": 12,
   "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/Mudarris-release.apk",
-  "notes": "شاشات الترحيب والتسجيل بصور جديدة، وإصلاح ألوان الوضع الداكن.",
-  "publishedAt": "2026-12-10T22:04:19Z",
-  "sha256": "2a7e30c3e126cc5fc82354f5964bf3f84f2f4a7e46cb4d1b84c9a50f263f4485",
+  "notes": "بصمة وميكروفون يعملان، واجهة رئيسية أكثر إحكاماً، صور شاشات البداية والتسجيل، وترقية الهوية إلى تطبيق الأستاذ.",
+  "publishedAt": "2026-12-10T22:42:49Z",
+  "sha256": "4858b5c34db39647f07b02dfb1d9b9adea1c0780c472c9bc39cd3d47896ba864",
   "mandatory": false
 }
