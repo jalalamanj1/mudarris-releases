@@ -1,9 +1,9 @@
 {
-  "version": "1.0.9",
-  "versionCode": 10,
+  "version": "1.1.0",
+  "versionCode": 11,
   "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/Mudarris-release.apk",
-  "notes": "النسخة الأولى: تجربة مجانية لمدة أسبوع ثم التفعيل عبر مدير التفعيل.",
-  "publishedAt": "2026-12-10T20:01:43Z",
-  "sha256": "8ca712ef42c58704ea9b32b1177dc6289748db3104fb4e5b8c57f309fef7407b",
+  "notes": "شاشات الترحيب والتسجيل بصور جديدة، وإصلاح ألوان الوضع الداكن.",
+  "publishedAt": "2026-12-10T22:04:19Z",
+  "sha256": "2a7e30c3e126cc5fc82354f5964bf3f84f2f4a7e46cb4d1b84c9a50f263f4485",
   "mandatory": false
 }
