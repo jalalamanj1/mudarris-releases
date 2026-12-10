@@ -1,0 +1,9 @@
+{
+  "version": "1.0.9",
+  "versionCode": 10,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/Mudarris-release.apk",
+  "notes": "النسخة الأولى: تجربة مجانية لمدة أسبوع ثم التفعيل عبر مدير التفعيل.",
+  "publishedAt": "2026-12-10T20:01:43Z",
+  "sha256": "8ca712ef42c58704ea9b32b1177dc6289748db3104fb4e5b8c57f309fef7407b",
+  "mandatory": false
+}
