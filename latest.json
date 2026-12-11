@@ -2,8 +2,8 @@
   "version": "1.3.0",
   "versionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/Mudarris-release.apk",
-  "notes": "تحديثات حقيقية من داخل التطبيق، لوحة الترخيص، تراجع عن الحذف، بحث شامل، استيراد الخطط السنوية من Excel، وتصدير PDF نصي.",
-  "publishedAt": "2026-12-11T09:02:22Z",
-  "sha256": "455828bdf1af9e9ec92b1bf3f5edbf67b9fb42798f62ee59b9872669908a5f4e",
+  "notes": "تحديثات حقيقية من داخل التطبيق، لوحة الترخيص، تراجع عن الحذف، بحث شامل، استيراد الخطط السنوية من Excel، وتصدير PDF نصي، مع تنظيم شاشة المزيد.",
+  "publishedAt": "2026-12-11T09:09:06Z",
+  "sha256": "a60a4e0b27d9fb870dceb64aa827af9226efa7fb8225749aa09e8fcabc00fd44",
   "mandatory": false
 }
