@@ -1,9 +1,9 @@
 {
-  "version": "1.3.6",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/19-ea357239/Mudarris-release.apk",
-  "notes": "أسعار الاشتراك الجديدة: 6 أشهر 15,000 د.ع، 12 شهراً 25,000 د.ع، مدى الحياة 75,000 د.ع.",
-  "publishedAt": "2026-12-11T12:08:25Z",
-  "sha256": "ea3572394a0ee551200fd33a963a38cb6f098588415acab08483d54b400770b4",
+  "version": "1.3.7",
+  "versionCode": 20,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/20-7a4359bf/Mudarris-release.apk",
+  "notes": "نموذج طلب الاشتراك: ملاحظات إضافية اختيارية ونص الموافقة على شروط الاستخدام وسياسة الخصوصية.",
+  "publishedAt": "2026-12-11T12:26:17Z",
+  "sha256": "7a4359bfed394d70d7c40c87e8c97db7a86840931e3e97007632a0a6476148ac",
   "mandatory": false
 }
