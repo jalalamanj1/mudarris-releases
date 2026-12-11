@@ -1,9 +1,9 @@
 {
-  "version": "1.3.8",
-  "versionCode": 21,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/21-41ecc981/Mudarris-release.apk",
-  "notes": "إصلاح زرّي الحفظ والإلغاء في نموذج الطالب، توضيح عدّاد التجربة، والأسعار الجديدة: 20,000 لستة أشهر و35,000 لسنة.",
-  "publishedAt": "2026-12-11T17:05:52Z",
-  "sha256": "41ecc98134fee3afa50a7049c227431dd8d15d174f0b29083217393ab3d402f2",
+  "version": "1.3.9",
+  "versionCode": 22,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/22-2a41eebf/Mudarris-release.apk",
+  "notes": "إخفاء شارة التجربة فور اعتماد التفعيل، وإصلاح أزرار نموذج الطالب، والأسعار الجديدة.",
+  "publishedAt": "2026-12-11T17:30:49Z",
+  "sha256": "2a41eebff1a55a0edae557b9b71ac874f9d749b1d396354990988880bbc24b3c",
   "mandatory": false
 }
