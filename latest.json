@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "versionCode": 14,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/14-3b5a09e4/Mudarris-release.apk",
-  "notes": "تفعيل طلبات التنشيط الحقيقية لقسم مدرّس، مع تحديثات التطبيق، لوحة الترخيص، تراجع عن الحذف، البحث الشامل، استيراد الخطط السنوية، وتصدير PDF نصي.",
-  "publishedAt": "2026-12-11T09:31:12Z",
-  "sha256": "3b5a09e4a863c91bb348e82b1a6d5b31d57e7e1d69665bc664b962d06373bc4a",
+  "version": "1.3.2",
+  "versionCode": 15,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/15-951284b5/Mudarris-release.apk",
+  "notes": "إصلاح إرسال بلاغات الدعم إلى مدير التفعيل، فتح نافذة الترخيص من شارة التجربة، وإرسال البلاغات القديمة المحفوظة على الجهاز.",
+  "publishedAt": "2026-12-11T10:00:54Z",
+  "sha256": "951284b580a47afdce085891ac479fbc41bb2a33ee76c60a6c78c97038def6c1",
   "mandatory": false
 }
