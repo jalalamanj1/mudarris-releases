@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "versionCode": 23,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/23-acaebfb2/Mudarris-release.apk",
-  "notes": "رأس موحّد في كل التبويبات، امتداد الخلفية تحت شريط الحالة، تجربة مبنية على وقت تثبيت التطبيق، قوائم منسدلة بتصميم التطبيق، بطاقات السجل الأربع فقط، والمكتبة قريباً.",
-  "publishedAt": "2026-12-12T08:59:56Z",
-  "sha256": "acaebfb2b5f02dc88870babc66ee078ac21a33204044e727b3eb566c79950703",
+  "version": "1.4.1",
+  "versionCode": 24,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/24-ba3b74e4/Mudarris-release.apk",
+  "notes": "رأس الرئيسية في نافذة الرئيسية فقط، رأس أبيض موحّد لبقية التبويبات، وضبط مساحات أشرطة النظام.",
+  "publishedAt": "2026-12-12T11:29:38Z",
+  "sha256": "ba3b74e4b083d75aea4a498d9aec5e92d3cda410677b1c29562c80137d4b5a1d",
   "mandatory": false
 }
