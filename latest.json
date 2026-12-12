@@ -1,9 +1,9 @@
 {
-  "version": "1.3.9",
-  "versionCode": 22,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/22-2a41eebf/Mudarris-release.apk",
-  "notes": "إخفاء شارة التجربة فور اعتماد التفعيل، وإصلاح أزرار نموذج الطالب، والأسعار الجديدة.",
-  "publishedAt": "2026-12-11T17:30:49Z",
-  "sha256": "2a41eebff1a55a0edae557b9b71ac874f9d749b1d396354990988880bbc24b3c",
+  "version": "1.4.0",
+  "versionCode": 23,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/23-acaebfb2/Mudarris-release.apk",
+  "notes": "رأس موحّد في كل التبويبات، امتداد الخلفية تحت شريط الحالة، تجربة مبنية على وقت تثبيت التطبيق، قوائم منسدلة بتصميم التطبيق، بطاقات السجل الأربع فقط، والمكتبة قريباً.",
+  "publishedAt": "2026-12-12T08:59:56Z",
+  "sha256": "acaebfb2b5f02dc88870babc66ee078ac21a33204044e727b3eb566c79950703",
   "mandatory": false
 }
