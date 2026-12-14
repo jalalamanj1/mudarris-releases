@@ -1,9 +1,9 @@
 {
-  "version": "1.4.3",
-  "versionCode": 26,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/26-cc8c8a23/Mudarris-release.apk",
-  "notes": "إصلاح هوامش رأس الرئيسية: الخلفية تمتد تحت شريط الحالة والمحتوى يبدأ بعده، مع رفع زر الإضافة فوق شريط التنقل.",
-  "publishedAt": "2026-12-13T07:42:37Z",
-  "sha256": "cc8c8a233af37f570c6cafddbd3d99a2d92be95cc457017f7d5514c6cd578c2e",
+  "version": "1.5.0",
+  "versionCode": 27,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/mudarris-releases/main/apk/27-7c338c26/Mudarris-release.apk",
+  "notes": "الجدول الدراسي الأسبوعي في الرئيسية، نقل التقويم إلى نافذة المهام، وإصلاح التمرير من فوق الجدول.",
+  "publishedAt": "2026-12-14T12:00:16Z",
+  "sha256": "7c338c26eb997fd4a34304e09f85581f62ca78724191719fb9fccdd4fffd7a58",
   "mandatory": false
 }
